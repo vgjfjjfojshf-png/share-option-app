@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c1119">
-<meta name="description" content="Share Option - High-performance real account trading signaling platform.">
-<title>Share Option - Enterprise Real Signaling</title>
+<meta name="description" content="Share Option - Low-risk automated trading systems and real-account portfolio solutions.">
+<title>Share Option - Automated Trading Systems</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -35,12 +35,9 @@
     overflow-x: hidden;
   }
 
-  h1, h2, h3, h4, .brand-font {
-    font-family: 'Space Grotesk', sans-serif;
-  }
-
+  h1, h2, h3, h4, .brand-font { font-family: 'Space Grotesk', sans-serif; }
   a { color: inherit; text-decoration: none; }
-  button, input, select { font: inherit; color: inherit; background: transparent; border: none; outline: none; }
+  button, input { font: inherit; color: inherit; background: transparent; border: none; outline: none; }
 
   .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
   .glass { background: rgba(12, 17, 25, 0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
@@ -87,7 +84,7 @@
   .fab-container { position: fixed; right: 1.5rem; bottom: calc(1.5rem + var(--safe-bottom)); z-index: 50; display: flex; flex-direction: column; gap: 0.75rem; }
   .fab { width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(0,0,0,0.4); transition: transform 0.2s; }
   .fab:hover { transform: scale(1.1); }
-  .fab-wa { background: #25d366; } .fab-tg { background: #27a7e7; }
+  .fab-tg { background: #27a7e7; }
 
   table { width: 100%; border-collapse: collapse; text-align: left; margin-top: 1rem; }
   th { background: rgba(36, 48, 70, 0.4); padding: 0.75rem 1rem; font-size: 0.8rem; color: var(--dim); border-bottom: 1px solid var(--line); }
@@ -101,6 +98,7 @@
 </head>
 <body>
 
+<!-- Header Navigation -->
 <header class="glass" style="position: sticky; top: 0; z-index: 40; padding: 0.85rem 0;">
   <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
     <a href="#" onclick="showSection('home')" style="display: flex; align-items: center; gap: 0.6rem; font-size: 1.25rem;" class="brand-font">
@@ -109,41 +107,41 @@
     </a>
     <nav style="display: flex; gap: 1.5rem; align-items: center; font-size: 0.9rem;">
       <a href="#" onclick="showSection('home')" class="dim hide-mobile">Home</a>
-      <a href="#features" onclick="showSection('home')" class="dim hide-mobile">Features</a>
-      <a href="#" onclick="showSection('plans')" class="dim hide-mobile">Real Plans</a>
-      <!-- رابط قناة تلغرام العامة في الهيدر -->
-      <a href="https://t.me/ShareOptionapp" target="_blank" class="dim" style="display:flex; align-items:center; gap:0.3rem;"><span class="ok">●</span> TG Channel</a>
+      <a href="#features" onclick="showSection('home')" class="dim hide-mobile">Systems</a>
+      <a href="https://t.me/ShareOptionapp" target="_blank" class="dim" style="display:flex; align-items:center; gap:0.3rem;"><span class="ok">●</span> Telegram Channel</a>
       
       <span id="userNavDisplay" style="display:none; color: var(--gold); font-weight: 700;"></span>
       <button id="navLoginBtn" onclick="showAuthModal('login')" class="btn ghost" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Sign In</button>
-      <button id="navRegBtn" onclick="showAuthModal('register')" class="btn glow" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Create Account</button>
-      <button id="navDashBtn" onclick="showSection('dashboard')" class="btn glow" style="display:none; padding: 0.45rem 0.9rem; font-size: 0.85rem;">Dashboard</button>
+      <button id="navRegBtn" onclick="showAuthModal('register')" class="btn glow" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Get Started</button>
+      <button id="navDashBtn" onclick="showSection('dashboard')" class="btn glow" style="display:none; padding: 0.45rem 0.9rem; font-size: 0.85rem;">Portal</button>
       <button id="navLogoutBtn" onclick="handleLogout()" class="btn ghost" style="display:none; padding: 0.45rem 0.9rem; font-size: 0.85rem;">Logout</button>
     </nav>
   </div>
 </header>
 
+<!-- HOME / LANDING SECTION -->
 <main id="sec-home" class="container" style="padding-top: 4rem; padding-bottom: 5rem;">
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3.5rem; align-items: center;">
     <div>
       <div class="badge badge-gold" style="margin-bottom: 1.2rem;">
-        <span style="width: 8px; height: 8px; border-radius: 50%; background: var(--gold);"></span> Live Real-Account Execution
+        <span style="width: 8px; height: 8px; border-radius: 50%; background: var(--gold);"></span> Automated Trading System Solutions
       </div>
       <h1 class="hero-title" style="font-size: 3.2rem; font-weight: 700; line-height: 1.15; margin-bottom: 1.2rem;">
-        Automated signals delivered to your <span style="color: var(--gold);">Real Broker</span>.
+        New Solution | <span style="color: var(--gold);">Low Risk For All</span>
       </h1>
       <p class="dim" style="font-size: 1.1rem; margin-bottom: 2rem;">
-        No demo environment delays. Connect your real Pocket Option, Quotex, or IQ Option portfolio. Zero upfront subscription—commission fees are deducted only after verified profits.
+        Automated real-account execution engineered for minimum drawdown and continuous portfolio optimization. Zero upfront fees—commission applies only on verified profit withdrawals.
       </p>
       <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-        <button onclick="showAuthModal('register')" class="btn" style="padding: 0.85rem 1.8rem;">Create Real Account</button>
-        <a href="https://t.me/ShareOptionapp" target="_blank" class="btn ghost" style="padding: 0.85rem 1.8rem; display:inline-flex; align-items:center; justify-content:center;">Join Telegram Channel</a>
+        <button onclick="showAuthModal('register')" class="btn" style="padding: 0.85rem 1.8rem;">Initialize System Solution</button>
+        <a href="https://t.me/ShareOptionapp" target="_blank" class="btn ghost" style="padding: 0.85rem 1.8rem;">Join Telegram Channel</a>
       </div>
     </div>
 
+    <!-- Dynamic Calculator Widget -->
     <div class="panel" style="padding: 2.2rem;">
-      <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;">Dynamic Capital Calculator</h3>
-      <p class="dim" style="font-size: 0.85rem; margin-bottom: 1.5rem;">Adjust capital to model position sizing and return thresholds:</p>
+      <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;">System Capital Calculator</h3>
+      <p class="dim" style="font-size: 0.85rem; margin-bottom: 1.5rem;">Model expected position sizing and risk thresholds:</p>
       
       <div style="margin-bottom: 1.2rem;">
         <label for="capitalInput" style="font-size: 0.8rem; color: var(--dim); display: block; margin-bottom: 0.4rem;">Trading Capital (USD)</label>
@@ -161,61 +159,40 @@
         </div>
       </div>
       
-      <button onclick="showAuthModal('register')" class="btn glow" style="width:100%;">Apply To Live Account</button>
+      <button onclick="showAuthModal('register')" class="btn glow" style="width:100%;">Connect Real Account</button>
     </div>
   </div>
 
+  <!-- Systems Grid -->
   <div id="features" style="margin-top: 6rem;">
-    <h2 style="text-align: center; font-size: 2.2rem; margin-bottom: 3rem;">Engineered for Precision & Speed</h2>
+    <h2 style="text-align: center; font-size: 2.2rem; margin-bottom: 3rem;">Three Diverse Systems For All</h2>
     <div class="grid-3">
       <div class="panel" style="padding: 2rem;">
-        <div style="font-size: 1.8rem; margin-bottom: 1rem;">⚡</div>
-        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Low-Latency Dispatch</h3>
-        <p class="dim" style="font-size: 0.9rem;">Signals parsed from our VIP master room are pushed within milliseconds to broker execution gateways.</p>
-      </div>
-      <div class="panel" style="padding: 2rem;">
         <div style="font-size: 1.8rem; margin-bottom: 1rem;">🛡️</div>
-        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Risk Limit Safeguards</h3>
-        <p class="dim" style="font-size: 0.9rem;">Automated circuit breakers lock trading if account drawdown exceeds your pre-set daily stop limit.</p>
+        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Passive Accumulation</h3>
+        <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.2rem;">Consistent portfolio growth with lowest drawdown. Targeted ROI: 3% - 5% / Week. Maximum drawdown cap: 2%.</p>
+        <button onclick="selectSystem('PASSIVE')" class="btn ghost" style="width:100%; font-size:0.8rem;">Select Passive</button>
       </div>
       <div class="panel" style="padding: 2rem;">
-        <div style="font-size: 1.8rem; margin-bottom: 1rem;">📈</div>
-        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Profit-Only Fees</h3>
-        <p class="dim" style="font-size: 0.9rem;">No monthly subscription fees. We charge a fair performance fee only after successful profit withdrawals.</p>
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">🚀</div>
+        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Accelerated Compounding</h3>
+        <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.2rem;">Strategic stake progression for maximized gains. Managed risk staircase with automatic loss reset protection.</p>
+        <button onclick="selectSystem('COMPOUNDING')" class="btn ghost" style="width:100%; font-size:0.8rem;">Select Compounding</button>
+      </div>
+      <div class="panel" style="padding: 2rem;">
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">⚡</div>
+        <h3 style="font-size: 1.25rem; margin-bottom: 0.6rem;">Share Pool Solution</h3>
+        <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.2rem;">Own a share of a secure, high-capital fund leveraging master accounts with professional fund stewardship.</p>
+        <button onclick="selectSystem('SHARE_POOL')" class="btn ghost" style="width:100%; font-size:0.8rem;">Select Share Pool</button>
       </div>
     </div>
   </div>
 </main>
 
-<main id="sec-plans" class="container" style="display:none; padding-top: 4rem; padding-bottom: 5rem;">
-  <h1 style="font-size: 2.5rem; margin-bottom: 0.8rem;">Real Account Execution Strategies</h1>
-  <p class="dim" style="margin-bottom: 3rem;">Configure how binary options signals execute against your broker balance:</p>
-  
-  <div class="grid-3">
-    <div class="panel" style="padding: 2.2rem;">
-      <h3 style="font-size: 1.4rem;">🛡️ Conservative Passive</h3>
-      <div style="font-size: 2.2rem; margin: 1rem 0;" class="ok brand-font">5% - 10%</div>
-      <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.8rem;">Fixed percentage stake per signal. Ideal for consistent risk preservation. Commission fee: 20% on profit.</p>
-      <button onclick="selectPlan('PASSIVE')" class="btn" style="width:100%;">Select Conservative</button>
-    </div>
-    <div class="panel" style="padding: 2.2rem;">
-      <h3 style="font-size: 1.4rem;">🚀 Aggressive Compounding</h3>
-      <div style="font-size: 2.2rem; margin: 1rem 0;" class="gold brand-font">10% → 30%</div>
-      <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.8rem;">Scales stake size up on consecutive winning signals and resets on drawdown. Commission fee: 40% on profit.</p>
-      <button onclick="selectPlan('COMPOUNDING')" class="btn" style="width:100%;">Select Compounding</button>
-    </div>
-    <div class="panel" style="padding: 2.2rem;">
-      <h3 style="font-size: 1.4rem;">⚡ Master Pool Share</h3>
-      <div style="font-size: 2.2rem; margin: 1rem 0; color: #27a7e7;" class="brand-font">Pool Allocation</div>
-      <p class="dim" style="font-size: 0.9rem; margin-bottom: 1.8rem;">Mirror trades proportionally from our primary liquidity pool. Commission fee: 30% on profit.</p>
-      <button onclick="selectPlan('POWER_POOL')" class="btn ghost" style="width:100%;">Request Pool Access</button>
-    </div>
-  </div>
-</main>
-
+<!-- AUTHENTICATION SECTION -->
 <main id="sec-auth" class="container" style="display:none; padding-top: 5rem; padding-bottom: 5rem;">
   <div class="panel" style="max-width: 440px; margin: 0 auto; padding: 2.5rem;">
-    <h2 id="authTitle" style="font-size: 1.8rem; text-align:center; margin-bottom: 1.5rem;">Create Your Real Account</h2>
+    <h2 id="authTitle" style="font-size: 1.8rem; text-align:center; margin-bottom: 1.5rem;">Initialize System Access</h2>
     
     <form id="realAuthForm" onsubmit="handleAuthSubmit(event)">
       <div id="nameField" class="fl">
@@ -235,25 +212,26 @@
 
       <div id="authError" style="color: var(--bad); font-size: 0.85rem; margin-bottom: 1.2rem; display: none; background: rgba(255,92,108,0.1); border: 1px solid rgba(255,92,108,0.3); border-radius: 8px; padding: 0.6rem;"></div>
 
-      <button type="submit" id="submitBtn" class="btn" style="width: 100%; padding: 0.85rem;">Create Account</button>
+      <button type="submit" id="submitBtn" class="btn" style="width: 100%; padding: 0.85rem;">Continue</button>
     </form>
 
     <div style="margin-top: 1.5rem; text-align: center; font-size: 0.9rem;" class="dim">
-      <span id="authSwitchText">Already registered?</span>
+      <span id="authSwitchText">Already have an account?</span>
       <a href="#" id="authSwitchLink" onclick="toggleAuthMode(event)" style="color: var(--gold); font-weight: 700; margin-left: 0.3rem;">Sign in</a>
     </div>
   </div>
 </main>
 
+<!-- PROTECTED DASHBOARD SECTION -->
 <main id="sec-dashboard" class="container" style="display:none; padding-top: 3.5rem; padding-bottom: 5rem;">
   <div class="panel" style="padding: 2rem; margin-bottom: 2rem;">
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
       <div>
-        <h2 style="font-size: 1.8rem;">Live Account Portal</h2>
+        <h2 style="font-size: 1.8rem;">Automated System Portal</h2>
         <p class="dim" id="dashUserEmail">User: loading...</p>
       </div>
       <div class="badge badge-ok" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">
-        ● SYSTEM LIVE & CONNECTED
+        ● SYSTEM LIVE & OPTIMIZED
       </div>
     </div>
   </div>
@@ -264,49 +242,43 @@
       <div style="font-size: 2rem; font-weight: 700; margin-top: 0.4rem;" class="gold brand-font" id="dashBalance">$1,000.00</div>
     </div>
     <div class="panel" style="padding: 1.5rem;">
-      <span class="dim" style="font-size: 0.85rem;">Active Execution Strategy</span>
+      <span class="dim" style="font-size: 0.85rem;">Active System Solution</span>
       <div style="font-size: 1.4rem; font-weight: 700; margin-top: 0.4rem;" class="ok brand-font" id="dashStrategy">PASSIVE</div>
     </div>
     <div class="panel" style="padding: 1.5rem;">
-      <span class="dim" style="font-size: 0.85rem;">Pending Profit Fees</span>
+      <span class="dim" style="font-size: 0.85rem;">Pending Performance Fees</span>
       <div style="font-size: 2rem; font-weight: 700; margin-top: 0.4rem;" class="brand-font">$0.00</div>
     </div>
   </div>
 
+  <!-- Activity Log Table -->
   <div class="panel" style="padding: 2rem;">
-    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Recent Signal Executions</h3>
+    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">System Execution History</h3>
     <div style="overflow-x: auto;">
       <table>
         <thead>
           <tr>
             <th>TIMESTAMP</th>
-            <th>ASSET PAIR</th>
-            <th>DIRECTION</th>
-            <th>STAKE</th>
-            <th>RESULT</th>
+            <th>SYSTEM MODULE</th>
+            <th>ACTION</th>
+            <th>ALLOCATION</th>
+            <th>STATUS</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>2026-11-07 18:42</td>
-            <td>EUR/USD (OTC)</td>
-            <td><span class="ok" style="font-weight:700;">CALL ▲</span></td>
+            <td>Passive Accumulation</td>
+            <td><span class="ok" style="font-weight:700;">EXECUTE ▲</span></td>
             <td>$50.00</td>
-            <td><span class="badge badge-ok">WIN (+$46.00)</span></td>
+            <td><span class="badge badge-ok">OPTIMIZED (+$46.00)</span></td>
           </tr>
           <tr>
             <td>2026-11-07 17:15</td>
-            <td>GBP/JPY</td>
-            <td><span class="bad" style="font-weight:700;">PUT ▼</span></td>
-            <td>$50.00</td>
-            <td><span class="badge badge-ok">WIN (+$45.50)</span></td>
-          </tr>
-          <tr>
-            <td>2026-11-07 15:30</td>
-            <td>USD/CAD</td>
-            <td><span class="ok" style="font-weight:700;">CALL ▲</span></td>
-            <td>$50.00</td>
-            <td><span class="badge badge-gold">REFUND ($0.00)</span></td>
+            <td>Compounding Step 1</td>
+            <td><span class="gold" style="font-weight:700;">COMPOUND ▲</span></td>
+            <td>$100.00</td>
+            <td><span class="badge badge-ok">SECURED (+$92.00)</span></td>
           </tr>
         </tbody>
       </table>
@@ -314,14 +286,14 @@
   </div>
 </main>
 
-<!-- أزرار الدعم العائمة مع حساب تلغرام الخاص بك -->
+<!-- Floating Support Button -->
 <div class="fab-container">
-  <!-- زر تواصل تلغرام الشخصي/الدعم -->
-  <a href="https://t.me/adamadams123" target="_blank" class="fab fab-tg" aria-label="Telegram Support">
+  <a href="https://t.me/adamadams123" target="_blank" class="fab fab-tg" aria-label="Direct Telegram Support">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M21.5 3.5L2.8 10.7c-1.3.5-1.3 1.3-.2 1.6l4.8 1.5 1.8 5.6c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.3-1.5ZM8.5 13.5l9.3-5.9c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.9-4.4Z"/></svg>
   </a>
 </div>
 
+<!-- Frontend Controller Script -->
 <script>
 let authMode = 'register';
 let currentUser = null;
@@ -362,17 +334,17 @@ function updateAuthUI() {
   errorBox.style.display = 'none';
 
   if (authMode === 'register') {
-    title.innerText = 'Create Your Real Account';
+    title.innerText = 'Initialize System Access';
     nameField.style.display = 'block';
     submitBtn.innerText = 'Create Account';
-    switchText.innerText = 'Already registered?';
+    switchText.innerText = 'Already have an account?';
     switchLink.innerText = 'Sign in';
   } else {
-    title.innerText = 'Sign in to Real Account';
+    title.innerText = 'Sign in to System Portal';
     nameField.style.display = 'none';
     submitBtn.innerText = 'Sign in';
     switchText.innerText = "Don't have an account?";
-    switchLink.innerText = 'Create account';
+    switchLink.innerText = 'Get started';
   }
 }
 
@@ -442,12 +414,12 @@ function handleLogout() {
   showSection('home');
 }
 
-function selectPlan(planName) {
+function selectSystem(systemName) {
   if (!currentUser) {
     showAuthModal('register');
     return;
   }
-  document.getElementById('dashStrategy').innerText = planName;
+  document.getElementById('dashStrategy').innerText = systemName;
   showSection('dashboard');
 }
 
